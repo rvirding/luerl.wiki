@@ -6,6 +6,8 @@ On the most basic level the standard libraries (`luerl_lib_...`) provide some of
 
 That is a good start for basic programs but in the case we use luerl to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
 
+
+## Example: add function
 A very trivial example would be a add function:
 
 ```erlang
@@ -18,6 +20,8 @@ luerl:eval("return add(1, 1)", St1).
 ```
 
 A more complex example would be creating a process that counts things (yes that can also be done with variables but lets ignore that part). We implement a function called `counter` that will spawn a new erlang process that waits for messages. Then we return a table with 3 functions (`add`, `sub`, and `get`) that act as closures around the processes PID. We now have a lua table that can uses `send`, `receive` and `spawn` all functions that usually can't be accessed from luerl directly.
+
+## Example: counter process
 
 ```erlang
 %% Our loop function for the process
@@ -67,3 +71,17 @@ luerl:eval("c = counter(0); print(\"0: \", c.get()); c.add(1); print(\"1: \", c.
 %%   1: 0
 %%   2: 1
 ```
+
+## Sandboxing
+
+Sometimes we want to do exactly the opposite, not add functionality to what the luerl interpreter can do but remove it. Since, as discussed above, the only way it can access functionality is if it is stored in one of the tables (that reside in the state) restricting functionality is as simple as removing some of the tables.
+
+If we for example we really hate math and want to make sure no mathematical functions are ever called in scripts we run we could do the following:
+
+```erlang
+St0 = luerl:init().
+St1 = luerl:set_table([math], <<"no math for you!">>, St0).
+luerl:eval("return math", St1).
+```
+
+Of cause this also works with other tables, like `io` or `file` which would prevent a lua script to access files or perform IO-operations (not as fun as forbidding math but in some cases still helpful).
