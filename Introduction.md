@@ -1,5 +1,9 @@
-Luerl is an implementation of Lua 5.2 programming language designed to support general procedural programming with data description facilities. It also offers good support for object-oriented programming, functional programming, and data-driven programming. Lua is intended to be used as powerful, lightweight, embbedable scripting language for any program that need one. Luerl is implemented as a library, written in clean Erlang/OTP.
+Luerl is an implementation of standard Lua 5.2 written in Erlang/OTP.
 
-Being an extension language, Lua has no notion of a "main" program: it only works embedded in a host, called the embedding program or simple the host. The host program can invoke functions to execute a piece of Lua code, can write and read Lua variables, and can call Erlang functions by Lua code.
+Lua is a powerful, efficient, lightweight, embeddable scripting language common in games, IoT devices, AI bots, machine learning and scientific computing research.
+
+It supports procedural programming, object-oriented programming, functional programming, data-driven programming, and data description. Luerl is implemented as a library, written in clean Erlang/OTP.
+
+Being en extension language, Lua has no notion of a "main" program: it only works embedded in a host simple called the embedding program. The host program can invoke functions to execute a piece of Lua code, can write and read Lua variables, and can call Erlang functions by Lua code.
 
 Through the use of Erlang functions, Luerl can be augmented to cope with a wide range of different domains, thus creating customized programming languages sharing a syntactical framework.
