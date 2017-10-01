@@ -1,5 +1,5 @@
 ### How to get Luerl
-Lua is implemented in Luerl as a library to start using it you first need to include the library on your Erlang project as dependency on your OTP application.
+Lua is implemented in [Luerl](https://luerl.org) as a library to start using it you first need to include the library on your Erlang project as dependency on your OTP application.
 
 For this tutorial we're going to use [erlang.mk](https://erlang.mk) to setup quickly our environment, build our code and start or stop our release.
 
