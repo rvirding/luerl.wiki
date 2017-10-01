@@ -1,10 +1,10 @@
-### How to get luerl?
+### How to get Luerl
 
-### How to print a basic hello world?
+### How to print a basic hello world
 
-### How to call Erlang from Lua?
+### How to call Erlang from Lua
 
-### How to call Lua from Erlang?
+### How to call Lua from Erlang
 
 ### Where are the libraries?
 
