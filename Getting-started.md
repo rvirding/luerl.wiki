@@ -19,7 +19,7 @@ For a step by step:
 
 `$ make`
 
-From that point onward you can create an src/ folder or start using templates.
+From that point onward you can create an src/ folder or start using erlang.mk templates.
 
 ### How to print a basic hello world
 
