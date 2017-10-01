@@ -1,9 +1,11 @@
-### How can I get this?
+### How to get luerl?
 
-### How can I print a basic hello world?
+### How to print a basic hello world?
 
-### How about call Erlang from Lua?
+### How to call Erlang from Lua?
 
-### How about Lua from Erlang?
+### How to call Lua from Erlang?
 
 ### Where are the libraries?
+
+### Show me some examples!
