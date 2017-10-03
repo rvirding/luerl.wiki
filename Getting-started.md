@@ -19,7 +19,7 @@ For a step by step:
 
 `$ make`
 
-From that point onward you can create an src/ folder or start using erlang.mk [templates](https://erlang.mk/guide/getting_started.html#_using_templates).
+From that point you can create an src/ folder or start using erlang.mk [templates](https://erlang.mk/guide/getting_started.html#_using_templates).
 
 ### Hello world
 `$ git clone https://github.com/nonsensews/luerl_demo.git`
