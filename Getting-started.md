@@ -21,7 +21,7 @@ For a step by step:
 
 From that point onward you can create an src/ folder or start using erlang.mk templates.
 
-### How to print a basic hello world
+### How to run a basic hello world
 `$ git clone https://github.com/nonsensews/luerl_demo.git`
 
 `$ cd luerl_demo`
