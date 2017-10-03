@@ -3,7 +3,7 @@ Lua is implemented in [Luerl](https://luerl.org) as a library to start using it 
 
 For this tutorial we're going to use [erlang.mk](https://erlang.mk) to setup quickly our environment, build our code and start or stop our release.
 
-Erlang.mk is very easy to setup: create a folder, put Erlang.mk in it, and write a Makefile containing:
+Erlang.mk is very easy to setup: create a folder, put Erlang.mk in it, and write a Makefile:
 
 `include erlang.mk`
 
