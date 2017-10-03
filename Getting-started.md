@@ -21,7 +21,7 @@ For a step by step:
 
 From that point onward you can create an src/ folder or start using erlang.mk [templates](https://erlang.mk/guide/getting_started.html#_using_templates).
 
-### How-to hello world
+### Hello World!
 `$ git clone https://github.com/nonsensews/luerl_demo.git`
 
 `$ cd luerl_demo`
@@ -38,6 +38,3 @@ For the impatiente
 `$ cd ships`
 
 `$ ./demo.sh`
-
-### TBD
-explain more and make things more tutorial-lish lol still in progress.
