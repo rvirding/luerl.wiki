@@ -32,7 +32,7 @@ From that point onward you can create an src/ folder or start using erlang.mk [t
 
 `$ ./hello.sh`
 
-### Show me the spaceships!
+### Show me the ships!
 `$ cd ships`
 
 `$ ./demo.sh`
