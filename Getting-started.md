@@ -36,3 +36,6 @@ From that point onward you can create an src/ folder or start using erlang.mk [t
 `$ cd ships`
 
 `$ ./demo.sh`
+
+### TBD
+explain more and make things more tutorial-lish lol still in progress.
