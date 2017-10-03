@@ -1,4 +1,4 @@
-### How to get Luerl
+### How-to get Luerl
 Lua is implemented in [Luerl](https://luerl.org) as a library to start using it you first need to include the library on your Erlang project as dependency on your OTP application.
 
 For this tutorial we're going to use [erlang.mk](https://erlang.mk) to setup quickly our environment, build our code and start or stop our release.
@@ -21,7 +21,7 @@ For a step by step:
 
 From that point onward you can create an src/ folder or start using erlang.mk templates.
 
-### hello world
+### How-to hello world
 `$ git clone https://github.com/nonsensews/luerl_demo.git`
 
 `$ cd luerl_demo`
@@ -32,7 +32,7 @@ From that point onward you can create an src/ folder or start using erlang.mk te
 
 `$ ./hello.sh`
 
-### Show me some spaceships!
-`$ cd luerl_demo`
+### Show me the spaceships!
+`$ cd ships`
 
 `$ ./demo.sh`
