@@ -20,5 +20,5 @@ error when called. For example the functions defined in
       if i == 3 then break end
     end
 
-**N.B.** This only occurs if the loop is actually exited with the
+**Note:** This only occurs if the loop is actually exited with the
 break, otherwise there is no problem.
