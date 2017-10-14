@@ -1,8 +1,8 @@
-All functions optionally accept a **Lua State** parameter. The Lua State is the state of a Lua VM instance. It can be carried from one call to the next. If no State is passed in, a new state is initiated for the function call.
-
-Note that **Forms** (see definition below) can travel between different States. They are precompiled bits of code, independent of State. That you can 'carry them around' is unique to Luerl.
+All functions optionally accept a **Lua State** parameter. The Lua State is the state of a Lua virtual machine instance. It can be carried from one call to the next. If no State is passed in, a new state is initiated for the function call.
 
 As it is possible in Lua to create self-referencing data structures, indeed the standard libraries have many instances of this, then using the functions which decode their return values can cause an infinite loop during the decoding. An simple example is the top level table which contains a key **_G** which references the top-level table.
+
+Note that Lua **Chunks** (see definition below) can travel between different States. They are precompiled bits of code, independent of State. That you can 'carry around' this is no unique to Luerl but it is a low-level implementation detail of the standard Lua language, for more information on chunks check out the official Lua 5.2 reference manual.
 
 ### Hello Examples
 See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`.
@@ -17,7 +17,7 @@ See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`
 
 **Spec Definitions:**   
 **Binary** means an Erlang binary string.   
-**Form** means a portion of precompiled bytecode. (also ambiguously called **Compiled Chunks** here and **Chunks** in the samples.)    
+**Chunks** means a portion of precompiled bytecode.
 **State** means a Lua State, this *is* a Lua VM instance.     
 **Path** means a file system path and file name.  
 **KeyPath** means an Erlang list of **atoms** representing nested names, e.g. [table,pack] for table.pack.  
