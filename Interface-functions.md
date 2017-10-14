@@ -2,7 +2,7 @@ All functions optionally accept a **Lua State** parameter. The Lua State is the 
 
 As it is possible in Lua to create self-referencing data structures, indeed the standard libraries have many instances of this, then using the functions which decode their return values can cause an infinite loop during the decoding. An simple example is the top level table which contains a key **_G** which references the top-level table.
 
-Note that Lua **Chunks** (see definition below) can travel between different States. They are precompiled bits of code, independent of State. That you can 'carry around' this is no unique to Luerl but a low-level implementation detail of the standard [Language](https://lua.org), for more on chunks [check out](https://www.lua.org/manual/5.2/manual.html#3.3.2) the official Lua 5.2 [reference manual](https://www.lua.org/manual/5.2/manual.html).
+Note that Lua **Chunks** (see definition below) can travel between different States. They are precompiled bits of code, independent of State. That you can 'carry around' this is no unique to Luerl but a low-level implementation detail of the standard [language](https://lua.org), for more on chunks [check out](https://www.lua.org/manual/5.2/manual.html#3.3.2) the official Lua 5.2 [reference manual](https://www.lua.org/manual/5.2/manual.html).
 
 ### Spec Definitions
 
