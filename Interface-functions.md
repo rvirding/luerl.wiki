@@ -18,6 +18,7 @@ See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`
 **Spec Definitions:**   
 **Binary** means an Erlang binary string.   
 **Chunks** means a portion of precompiled bytecode.
+
 **State** means a Lua State, this *is* a Lua VM instance.     
 **Path** means a file system path and file name.  
 **KeyPath** means an Erlang list of **atoms** representing nested names, e.g. [table,pack] for table.pack.  
