@@ -2,7 +2,7 @@ Luerl represents data in two ways, the internal and external formats. The extern
 
 In most cases using the external format is recommended as it makes code more readable and understandable. However in some cases saving the translation costs by directly manipulating data in the internal format can be worth it.
 
-To allow this luerl exports two sets of functions. To differentiate between taking the internal or external format all internal functions are **suffixed with a 1**. It is important to note that once a function for the internal representation is used there is no going back!
+To allow this the library exports two sets of functions. To differentiate between taking the internal or external format all internal functions are **suffixed with a 1**. It is important to note that once a function for the internal representation is used there is no going back!
 
 To illustrate the following two code examples are identical the first using the external representation the second using the internal one:
 
