@@ -4,6 +4,9 @@ Note that **Forms** (see definition below) can travel between different States. 
 
 As it is possible in Lua to create self-referencing data structures, indeed the standard libraries have many instances of this, then using the functions which decode their return values can cause an infinite loop during the decoding. An simple example is the top level table which contains a key **_G** which references the top-level table.
 
+### Hello Examples
+See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`.
+
 **eval** and **do** functions differ only in what they return. The **do** functions return results and a new Lua State, the **eval** functions return a tuple starting on 'ok' or 'error', then the result, or cause of error.
 
     do --> {Result, State} 
@@ -17,9 +20,6 @@ As it is possible in Lua to create self-referencing data structures, indeed the 
 **Path** means a file system path and file name.  
 **KeyPath** means an Erlang list of **atoms** representing nested names, e.g. [table,pack] for table.pack.  
 **Keys** I don't know
-
-**Examples**
-See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`.
 
 #### luerl:eval(String|Binary|Form[, State]) -> {ok, Result} | {error, Reason}.
  Evaluate a Lua expression passed in as a string or binary, and return its result.
