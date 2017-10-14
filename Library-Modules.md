@@ -4,8 +4,7 @@ There is also a library module, `luerl_lib`, which contains functions which may 
 
 #### luerl_lib:is_true_value(ReturnList) -> true | false.
 
-
-### Currently implemented library functions
+### Current functions
 
 - _G
 - _VERSION
