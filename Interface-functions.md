@@ -17,7 +17,6 @@ Note that Lua **Chunks** (see definition below) can travel between different Sta
 See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`.
 
 ### Functions
-
 **eval** and **do** functions differ only in what they return. The **do** functions return results and a new Lua State, the **eval** functions return a tuple starting on 'ok' or 'error', then the result, or cause of error.
 
     do --> {Result, State} 
