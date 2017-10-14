@@ -84,6 +84,4 @@ Call a method already defined in the state. `MethPath` is a list of keys to the 
  Args and Results must be a list of Luerl compatible erlang values.
 
 ### Notes
-Please avoid directly accessing functions in other modules which haven't been defined here. There are no guarantees that they will not change.
-
-This documentation interface is subject to change!
+This documentation is subject to change!
