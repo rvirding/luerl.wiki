@@ -4,7 +4,7 @@ As it is possible in Lua to create self-referencing data structures, indeed the 
 
 Note that Lua **Chunks** (see definition below) can travel between different States. They are precompiled bits of code, independent of State. That you can 'carry around' this is no unique to Luerl but it is a low-level implementation detail of the standard Lua language, for more information on chunks check out the official Lua 5.2 reference manual.
 
-**Spec Definitions:**
+### Spec Definitions
 
 **Binary** means an Erlang binary string.   
 **Chunks** means a portion of precompiled bytecode.   
