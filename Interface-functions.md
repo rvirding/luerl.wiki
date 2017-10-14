@@ -4,6 +4,15 @@ As it is possible in Lua to create self-referencing data structures, indeed the 
 
 Note that Lua **Chunks** (see definition below) can travel between different States. They are precompiled bits of code, independent of State. That you can 'carry around' this is no unique to Luerl but it is a low-level implementation detail of the standard Lua language, for more information on chunks check out the official Lua 5.2 reference manual.
 
+**Spec Definitions:**
+
+**Binary** means an Erlang binary string.   
+**Chunks** means a portion of precompiled bytecode.   
+**State** means a Lua State, this *is* a Lua VM instance.        
+**Path** means a file system path and file name.  
+**KeyPath** means an Erlang list of **atoms** representing nested names, e.g. [table,pack] for table.pack.  
+**Keys** I don't know
+
 ### Hello Examples
 See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`.
 
@@ -14,15 +23,6 @@ See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`
     do --> {Result, State} 
 
     eval --> {ok, Result} | {error, Reason}
-
-**Spec Definitions:**   
-**Binary** means an Erlang binary string.   
-**Chunks** means a portion of precompiled bytecode.
-
-**State** means a Lua State, this *is* a Lua VM instance.     
-**Path** means a file system path and file name.  
-**KeyPath** means an Erlang list of **atoms** representing nested names, e.g. [table,pack] for table.pack.  
-**Keys** I don't know
 
 #### luerl:eval(String|Binary|Form[, State]) -> {ok, Result} | {error, Reason}.
  Evaluate a Lua expression passed in as a string or binary, and return its result.
