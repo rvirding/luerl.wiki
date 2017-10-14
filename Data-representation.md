@@ -1,10 +1,10 @@
-Luerl represents data in two ways, the internal and external format. The external format is designed to interface as nice as possible with stock Erlang while the internal format represents data as it is handled inside the Lua interpreter.
+Luerl represents data in two ways, the internal and external format. The external format is designed to interface as nice as possible with native Erlang while the internal format represents data as it is handled inside the standard Lua interpreter.
 
 In most cases using the external format is recommended as it makes code more readable and understandable. However in some cases saving the translation costs by directly manipulating data in the internal format can be worth it.
 
-To allow this luerl exports two sets of functions. To differentiate between functions taking the internal or external format all functions that use the internal formate are **suffixed with a 1**. It is important to note that once a function for the internal representation is used there is no going back!
+To allow this luerl exports two sets of functions. To differentiate between taking the internal or external format all internal functions are **suffixed with a 1**. It is important to note that once a function for the internal representation is used there is no going back!
 
-To illustrate the following two bits of code are identical the first using the external representation the second using the internal one:
+To illustrate the following two code examples are identical the first using the external representation the second using the internal one:
 
 ```erlang
 St0 = luerl:init().
