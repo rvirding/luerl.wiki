@@ -83,6 +83,7 @@ Call a method already defined in the state. `MethPath` is a list of keys to the 
    fun(Args, State) -> {Results, State}
  Args and Results must be a list of Luerl compatible erlang values.
 
+### Notes
 
 This documentation interface is subject to change!
 
