@@ -2,7 +2,7 @@ All functions optionally accept a **Lua State** parameter. The Lua State is the 
 
 Note that **Forms** (see definition below) can travel between different States. They are precompiled bits of code, independent of State. That you can 'carry them around' is unique to Luerl.
 
-Please avoid directly accessing functions in other modules which haven't been defined here. There are no guarantees that they will not change.
+As it is possible in Lua to create self-referencing data structures, indeed the standard libraries have many instances of this, then using the functions which decode their return values can cause an infinite loop during the decoding. An simple example is the top level table which contains a key **_G** which references the top-level table.
 
 **eval** and **do** functions differ only in what they return. The **do** functions return results and a new Lua State, the **eval** functions return a tuple starting on 'ok' or 'error', then the result, or cause of error.
 
@@ -20,10 +20,6 @@ Please avoid directly accessing functions in other modules which haven't been de
 
 **Examples**
 See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`.
-
-### Note
-
-As it is possible in Lua to create self-referencing data structures, indeed the standard libraries have many instances of this, then using the functions which decode their return values can cause an infinite loop during the decoding. An simple example is the top level table which contains a key **_G** which references the top-level table.
 
 #### luerl:eval(String|Binary|Form[, State]) -> {ok, Result} | {error, Reason}.
  Evaluate a Lua expression passed in as a string or binary, and return its result.
@@ -84,5 +80,8 @@ Call a method already defined in the state. `MethPath` is a list of keys to the 
  using this interface:
    fun(Args, State) -> {Results, State}
  Args and Results must be a list of Luerl compatible erlang values.
- 
-N.B. This interface is subject to change!
+
+
+This documentation interface is subject to change!
+
+Please avoid directly accessing functions in other modules which haven't been defined here. There are no guarantees that they will not change.
