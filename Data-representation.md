@@ -29,13 +29,13 @@ luerl:eval("return t()", S1).
 
 For the Lua data types we internally use the corresponding Erlang:
 
-`nil		- nil`
+`nil		- atom nil`
 
-`true/false	- true/false`
+`true/false	- atoms true/false`
 
-`strings		- binaries`
+`strings	- binaries`
 
-`numbers		- floats`
+`numbers	- floats`
 
 `tables		- #table{} with array for keys 1..n, ordict for rest`
 
