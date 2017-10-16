@@ -30,12 +30,19 @@ luerl:eval("return t()", S1).
 For the Lua data types we internally use the corresponding Erlang:
 
 `nil		- nil`
+
 `true/false	- true/false`
+
 `strings		- binaries`
+
 `numbers		- floats`
+
 `tables		- #table{} with array for keys 1..n, ordict for rest`
+
 `userdata	- #userdata{}`
+
 `function	- #function{} or {function,Fun}`
+
 `thread		- #thread{}`
 
 See luerl.hrl for the field names of the records.
