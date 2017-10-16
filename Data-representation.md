@@ -27,10 +27,40 @@ luerl:eval("return t()", S1).
 
 # Datatypes
 
-## Number
+For the Lua data types we internally use the corresponding Erlang:
+
+nil		- nil
+true/false	- true/false
+strings		- binaries
+numbers		- floats
+tables		- #table{} with array for keys 1..n, ordict for rest
+userdata	- #userdata{}
+function	- #function{} or {function,Fun}
+thread		- #thread{}
+
+See luerl.hrl for the field names of the records.
+
+All tables are combinations of ttdicts and arrays. In each table an
+array is used for integer keys >= 1 while an ttdict is used for all
+other keys. We use this information when building/processing
+tables. Seems like Lua internaly stores elements as a (unordered)
+sequence of key-value elements, except maybe for the table part. Some
+tests show that using ttdicts for all elements results the system
+being 10-20% slower and using more memory.
+
+So using the array module for positive integer keys seems a reasonable
+choice. Direct read/write access is fast, but "shifting" access for
+example in table.insert/remove is not that efficient. Most table
+functions work after a fashion even in the "undefined" case all the
+elements don't have keys only in 1..n, but it seems like the order in
+which elements were added affects the outcome. We don't have any such
+information available. We do try to do something reasonable that sort
+of mirrors the Lua functions. 
+
+## Numbers
 Numbers are the same in both internal and external representations, they are represented as a simple number. Please be aware that inside the interpreter everything is treated as float as integers do not exist.
 
-## String
+## Strings
 As numbers strings are represented the same in both formats, luerl uses binary strings list strings will be interpreted as a table!
 
 ## Functions
