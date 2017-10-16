@@ -61,10 +61,10 @@ information available. We do try to do something reasonable that sort
 of mirrors the Lua functions. 
 
 ### Nil
-Nil is a type with a single value, nil, whose main property is to be different from any other value. As we have seen, a global variable has a nil value by default, before a first assignment, and you can assign nil to a global variable to delete it. Lua uses nil as a kind of non-value, to represent the absence of a useful value.
+Nil is a type represented by the Erlang atom *nil*, whose main property is to be different from any other value. Lua uses nil as a kind of non-value, to represent the absence of a useful value.
 
 ### Booleans
-Erlang atoms true and false.
+Erlang atoms *true* and *false*.
 
 ### Strings
 As numbers strings are represented the same in both formats, luerl uses binary strings list strings will be interpreted as a table!
