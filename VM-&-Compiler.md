@@ -1,5 +1,4 @@
-Virtual Machine
----------------
+## Lua Virtual Machine
 
 The VM is a hybrid. It uses normal Erlang function calls for Luerl
 calls and blocks and has a small instruction set for operations inside
@@ -55,8 +54,7 @@ so we can implement 'break' with a simple throw. The thrown value
 includes the tag so we can uniquely catch it and not get confused with
 a throw/error/exit from the erlang code.
 
-Compiler
---------
+## Compiler
 
 The compiler has state at different levels:
 
