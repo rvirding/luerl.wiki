@@ -1,6 +1,6 @@
 ## Lua Virtual Machine
 
-The VM is a hybrid. It uses normal Erlang function calls for Luerl
+The VM is a hybrid implementation. It uses normal Erlang function calls for Luerl
 calls and blocks and has a small instruction set for operations inside
 a block. This should make it not too difficult to compile down to
 straight Erlang in the future.
@@ -13,7 +13,7 @@ depending on how they are defined:
   stack of tuples, the LocalVars or Lvs, and referenced by offset in stack
   and offset in tuple.
 
-- Environemnt variables that are defined in functions which are
+- Environment variables that are defined in functions which are
   defined in this block or in sub-blocks. This mean they must be kept
   around as long as the functions are alive and are stored in the
   global heap as each invocation can modify them. They are kept in a
