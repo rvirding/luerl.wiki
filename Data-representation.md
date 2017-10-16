@@ -25,7 +25,7 @@ S1 = luerl:set_table1([<<"t">>], {function, F}, S0).
 luerl:eval("return t()", S1). 
 ```
 
-# Datatypes
+## Datatypes
 
 For the Lua data types we internally use the corresponding Erlang:
 
@@ -80,7 +80,7 @@ In the external format tables are represented as lists of tuples, where the firs
 
 In the internal format tables are represented as references, to allocate a table reference the function `luerl_emul:alloc_table/2` is that returns a new reference and a state that includes this reference then given a name using `luerl:set_table1/3`. As of writing this reading an entire table is not possible however single keys can be accessed using `luerl:get_table1/2` to resolve a name to a reference and then `luerl_emul:get_table_keys/3` to get the value for a given key in the table.
 
-### Virtual Machine
+## Virtual Machine
 
 The VM is a hybrid. It uses normal Erlang function calls for Luerl
 calls and blocks and has a small instruction set for operations inside
