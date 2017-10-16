@@ -39,11 +39,7 @@ For the Lua data types we internally use the corresponding Erlang:
 
 `tables		- #table{} with array for keys 1..n, ordict for rest`
 
-`userdata	- #userdata{}`
-
 `function	- #function{} or {function,Fun}`
-
-`thread		- #thread{}`
 
 See luerl.hrl for the field names of the records.
 
