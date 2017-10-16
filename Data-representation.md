@@ -43,22 +43,11 @@ For the Lua data types we internally use the corresponding Erlang:
 
 See luerl.hrl for the field names of the records.
 
-All tables are combinations of ttdicts and arrays. In each table an
+All tables are combinations of Erlang ttdicts and arrays. In each table an
 array is used for integer keys >= 1 while an ttdict is used for all
 other keys. We use this information when building/processing
 tables. Seems like Lua internaly stores elements as a (unordered)
-sequence of key-value elements, except maybe for the table part. Some
-tests show that using ttdicts for all elements results the system
-being 10-20% slower and using more memory.
-
-So using the array module for positive integer keys seems a reasonable
-choice. Direct read/write access is fast, but "shifting" access for
-example in table.insert/remove is not that efficient. Most table
-functions work after a fashion even in the "undefined" case all the
-elements don't have keys only in 1..n, but it seems like the order in
-which elements were added affects the outcome. We don't have any such
-information available. We do try to do something reasonable that sort
-of mirrors the Lua functions. 
+sequence of key-value elements, except maybe for the table part. 
 
 ### Nil
 Nil is a type represented by the Erlang atom *nil*, whose main property is to be different from any other value. Lua uses nil as a kind of non-value, to represent the absence of a useful value.
