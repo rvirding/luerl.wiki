@@ -15,7 +15,14 @@ For a step by step:
 
 `$ curl https://erlang.mk/erlang.mk -o erlang.mk`
 
-`$ echo "DEPS = luerl\ninclude erlang.mk" > Makefile`
+http://erlang.mk/ - http://erlang.mk/guide/[User guide]
+
+Embrace the power and simplicity of Makefiles.
+
+[source,make]
+PROJECT = ophelia
+DEPS = luerl
+include erlang.mk
 
 `$ make`
 
