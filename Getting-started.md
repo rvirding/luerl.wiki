@@ -17,7 +17,7 @@ For a step by step:
 
 http://erlang.mk/ - [User guide](http://erlang.mk/guide/)
 
-Embrace the power and simplicity of Makefiles.
+Create and embrace the power and simplicity of Makefiles.
 
 ``` Makefile
 PROJECT = ophelia
