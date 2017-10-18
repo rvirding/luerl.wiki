@@ -15,7 +15,7 @@ For a step by step:
 
 `$ curl https://erlang.mk/erlang.mk -o erlang.mk`
 
-http://erlang.mk/ - http://erlang.mk/guide/[User guide]
+http://erlang.mk/ - [User guide](http://erlang.mk/guide/)
 
 Embrace the power and simplicity of Makefiles.
 
