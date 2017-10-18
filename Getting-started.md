@@ -19,10 +19,11 @@ http://erlang.mk/ - [User guide](http://erlang.mk/guide/)
 
 Embrace the power and simplicity of Makefiles.
 
-[source,make]
+``` Makefile
 PROJECT = ophelia
 DEPS = luerl
 include erlang.mk
+```
 
 `$ make`
 
