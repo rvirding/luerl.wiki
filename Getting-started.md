@@ -15,8 +15,6 @@ For a step by step:
 
 `$ curl https://erlang.mk/erlang.mk -o erlang.mk`
 
-http://erlang.mk/ - [User guide](http://erlang.mk/guide/)
-
 Create a Makefile and with your favorite editor copy the next code, making if you need the correct changes to reflect your project needs.
 
 ``` Makefile
@@ -27,7 +25,7 @@ include erlang.mk
 
 `$ make`
 
-From that point you can create an src/ folder or start using erlang.mk [templates](https://erlang.mk/guide/getting_started.html#_using_templates).
+From that point you can create an src/ folder or start using http://erlang.mk/ - [User guide](http://erlang.mk/guide/).
 
 ### Hello world
 `$ git clone https://github.com/nonsensews/luerl_demo.git`
