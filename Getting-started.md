@@ -17,7 +17,7 @@ For a step by step:
 
 http://erlang.mk/ - [User guide](http://erlang.mk/guide/)
 
-Create a Makefile and with your favorite editor copy and paste the following snippet, making if you need the correct changes to reflect your project needs.
+Create a Makefile and with your favorite editor copy and paste the next code, making if you need the correct changes to reflect your project needs.
 
 ``` Makefile
 PROJECT = ophelia
