@@ -1,4 +1,3 @@
-### How-to install Luerl
 [Lua](https://lua.org) is implemented in [Luerl](https://luerl.org) as a library to start using it you need to include luerl as dependency on your OTP application.
 
 For this tutorial we're going to use [erlang.mk](https://erlang.mk) to setup quickly our environment, build our code and start or stop the project release.
