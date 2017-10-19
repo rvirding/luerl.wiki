@@ -1,4 +1,4 @@
-Luerl represents data in two ways, the internal and external formats. The external format is designed to interface as nice as possible with native Erlang while the internal format represents data as it is handled inside the standard Lua interpreter.
+Luerl represents data in two ways, an internal and external formats. The external format is designed to interface as nice as possible with native Erlang while the internal format represents data as it is handled inside the standard Lua interpreter.
 
 In most cases using the external format is recommended as it makes code more readable and understandable. However in some cases saving the translation costs by directly manipulating data in the internal format can be worth it.
 
