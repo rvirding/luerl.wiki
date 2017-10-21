@@ -11,3 +11,6 @@ Create a Makefile and include luerl to the project dependencies.
 ``` Makefile
 DEPS = luerl
 ```
+
+#### Source
+`git clone https://github.com/rvirding/luerl.git
