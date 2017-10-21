@@ -13,4 +13,4 @@ DEPS = luerl
 ```
 
 #### Source
-`git clone https://github.com/rvirding/luerl.git
+`git clone https://github.com/rvirding/luerl.git`
