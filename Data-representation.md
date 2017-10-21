@@ -58,10 +58,10 @@ Nil is a type represented by the Erlang atom *nil*, whose main property is to be
 Erlang atoms *true* and *false*.
 
 ### Strings
-As numbers strings are represented the same in both formats, luerl uses binary strings list strings will be interpreted as a table!
+Strings are represented the same in both formats, luerl uses binary strings list strings will be interpreted as a table!
 
 ### Numbers
-Numbers are the same in both internal and external representations, they are represented as a simple number. Please be aware that inside the interpreter everything is treated as float as integers do not exist.
+Numbers are the same in both internal and external representations, they are represented as a simple number. Please be aware that in Lua <= 5.2 numbers are treated as float as integers do not exist.
 
 ### Tables
 In the external format tables are represented as lists of tuples, where the first element is the index and the second the value or as lists of values where the index is implicitly assigned by their position in the list (starting with 1). The tables `[1]` and `[{1,1}]` are identical.
