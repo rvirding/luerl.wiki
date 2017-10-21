@@ -1,4 +1,4 @@
-The Lua interpreter runs entirely inside its own Lua VM implemented in pure Erlang/OTP, however by itself has no access to any Erlang functions or modules.
+The Lua interpreter runs entirely inside its own Lua VM implemented in Erlang/OTP, however by itself has no access to any Erlang functions or modules.
 
 This means that the only way to extend the reach of a lua script is by filling the tables in the interpreter state with (lua)functions that can reach over that boundary.
 
