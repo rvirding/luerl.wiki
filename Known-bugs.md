@@ -2,11 +2,11 @@ Some things which are known not to be implemented or work properly:
  
  - coroutines and goto
  
- - tail-call optimisation in return
- 
  - only limited standard libraries
  
  - proper handling of __ENV
+
+ - tail-call optimization in return
   
 
 Functions defined in a loop, _while_, _repeat_ and _for_, **and** when
