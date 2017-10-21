@@ -7,7 +7,7 @@ There is also a predefined way of passing data in and out of these functions. If
 One reason for having it this way is that it makes sandboxing very easy as Lua code cannot do this loading, it has to be done in the surrounding Erlang.
 
 
-### Sandboxing
+## Sandboxing
 
 Sometimes we want to do exactly the opposite, not add functionality to what the luerl interpreter can do but remove it. Since, as discussed above, the only way it can access functionality is if it is stored in one of the tables (that reside in the state) restricting functionality is as simple as removing some of the tables.
 
