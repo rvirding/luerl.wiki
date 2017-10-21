@@ -11,5 +11,3 @@ There you can include luerl to the project dependencies.
 ``` Makefile
 DEPS = luerl
 ```
-
-`$ make`
