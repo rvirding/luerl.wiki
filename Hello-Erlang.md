@@ -1,6 +1,6 @@
 The Lua interpreter runs entirely inside its own Lua VM implemented in Erlang/OTP, however by itself has no access to any Erlang functions or modules.
 
-This means that the only way to extend the reach of a lua script is by filling the tables in the interpreter state with (lua)functions that can reach over that boundary.
+This means that the only way to extend the reach of a Lua script is by filling the tables in the interpreter state with Lua functions that can reach over that boundary.
 
 On the most basic level the standard libraries (`luerl_lib_...`) provide some of those functions. When `luerl:init()` is run to create a new lua-state those libraries get loaded and their functions added to the related tables, `luerl_lib_io` is loaded to `io` and so on.
 
@@ -8,7 +8,7 @@ That is a good start for basic programs but in the case we use luerl to extend o
 
 ## Functions
 
-Before we go into details how to do that a few words should be lost about how functions are handled in luerl. A lua function maps to an erlang function with two arguments:
+Before we go into details how to do that a few words should be said about how functions are handled in Luerl. Here a Lua function maps to an Erlang function with two arguments:
 
 * the list of arguments passed to the lua function
 * the current state of the lua interpreter
