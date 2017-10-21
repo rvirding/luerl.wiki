@@ -6,7 +6,7 @@ If your project use [rebar3](http://www.rebar3.org/) and [hex.pm](http://hex.pm)
 #### erlang.mk
 Or use [erlang.mk](https://erlang.mk) to setup quickly your environment, build the code and project release.
 
-Erlang.mk is very easy to setup: create a folder, put Erlang.mk in it, and write a Makefile, there you can include luerl to your dependencies and reflect your project needs.
+There you can include luerl to the project dependencies.
 
 ``` Makefile
 DEPS = luerl
