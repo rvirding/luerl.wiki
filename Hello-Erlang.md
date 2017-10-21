@@ -105,17 +105,3 @@ luerl:eval("c = counter(0); print(\"0: \", c.get()); c.add(1); print(\"1: \", c.
 %%   1: 0
 %%   2: 1
 ```
-
-## Sandboxing
-
-Sometimes we want to do exactly the opposite, not add functionality to what the luerl interpreter can do but remove it. Since, as discussed above, the only way it can access functionality is if it is stored in one of the tables (that reside in the state) restricting functionality is as simple as removing some of the tables.
-
-If we for example we really hate math and want to make sure no mathematical functions are ever called in scripts we run we could do the following:
-
-```erlang
-St0 = luerl:init().
-St1 = luerl:set_table([math], <<"no math for you!">>, St0).
-luerl:eval("return math", St1).
-```
-
-Of cause this also works with other tables, like `io` or `file` which would prevent a lua script to access files or perform IO-operations (not as fun as forbidding math but in some cases still helpful).
