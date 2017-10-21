@@ -3,7 +3,7 @@
 #### Hex
 If your project use [rebar3](http://www.rebar3.org/) and [hex.pm](http://hex.pm), you can specify dependencies in your rebar.config like `{deps, [luerl]}`.
 
-#### erlang.mk
+#### Erlang.mk
 Or use [erlang.mk](https://erlang.mk) to setup quickly your environment, build the code and project release.
 
 Create a Makefile and include luerl to the project dependencies.
