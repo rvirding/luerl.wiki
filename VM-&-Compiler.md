@@ -1,7 +1,6 @@
 The Lua VM is a hybrid implementation. It uses normal Erlang function calls for Luerl
 calls and blocks and has a small instruction set for operations inside
-a block. This should make it not too difficult to compile down to
-straight Erlang in the future.
+a block. This is a pure stack machine.
 
 Blocks keep variables in tuples. There are two variable types
 depending on how they are defined:
@@ -29,8 +28,6 @@ and blocks. It is also passed as an argument into functions
 implemented in Erlang. This is so that event of a Lua/Luerl GC the
 collector uses the stack to determine which data in the global heap is
 to be saved.
-
-The VM is a pure stack machine.
 
 To handle multiple return values we always return a list of values.
 The only place this is not done is in luerl_eval.erl when getting
