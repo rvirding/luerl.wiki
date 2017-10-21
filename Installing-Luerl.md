@@ -1,4 +1,4 @@
-[Lua](https://lua.org) is implemented in [Luerl](https://luerl.org) as a library to start using it you need to include luerl as dependency on your OTP application.
+[Luerl](https://luerl.org) implement standard [Lua](https://lua.org) 5.2 as a library to start using it you need to include luerl as dependency on your OTP application.
 
 #### Hex
 If your project use [rebar3](http://www.rebar3.org/) and [hex.pm](http://hex.pm), you can specify dependencies in your rebar.config like `{deps, [luerl]}`.
