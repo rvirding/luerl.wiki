@@ -1,5 +1,3 @@
-## Lua Virtual Machine
-
 The VM is a hybrid implementation. It uses normal Erlang function calls for Luerl
 calls and blocks and has a small instruction set for operations inside
 a block. This should make it not too difficult to compile down to
