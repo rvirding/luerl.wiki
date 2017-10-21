@@ -1,6 +1,8 @@
 Luerl represents data in two ways, an internal and external formats. The external format is designed to interface as nice as possible with native Erlang while the internal format represents data as it is handled inside the standard Lua 5.2 VM and interpreter.
 
-In most cases using the external format is recommended as it makes code more readable and understandable. However in some cases saving the translation costs by directly manipulating data in the internal format can be worth it.
+The `luerl` module has two groups of functions, those ending in '1' and those that don't. Those that don't assume that the arguments are in external format and automatically encodes them, while those ending in '1' assume they are in internal format.
+
+In most cases using the external format is recommended as it makes code more readable and understandable. However saving the translation costs by directly manipulating data in the internal format can be worth it.
 
 To allow this the library exports two sets of functions. To differentiate between taking the internal or external format all internal functions are **suffixed with a 1**. It is important to note that once a function for the internal representation is used there is no going back!
 
