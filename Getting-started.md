@@ -40,7 +40,7 @@ From that point you can create an src/ folder or start using http://erlang.mk/ t
 ### For the impatient
 Show me the ships!
 
-If you are looking for a good surprise, you need to first get [sdl2](https://www.libsdl.org) and [sdl_image](https://www.libsdl.org/projects/SDL_image/) installed on your machine then you'll be are ready for the real thing.
+You first need to get [sdl2](https://www.libsdl.org) and [sdl_image](https://www.libsdl.org/projects/SDL_image/) installed on your machine then you'll be all set.
 
 `$ cd ships`
 
