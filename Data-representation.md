@@ -27,7 +27,7 @@ luerl:eval("return t()", S1).
 
 ## Datatypes
 
-For the Lua data types we internally use the corresponding Erlang:
+For the Lua data types we internally use their corresponding Erlang type:
 
 `nil		- atom nil`
 
@@ -44,9 +44,9 @@ For the Lua data types we internally use the corresponding Erlang:
 See [luerl.hrl](https://github.com/rvirding/luerl/blob/develop/src/luerl.hrl) for the field names of the records.
 
 All tables are combinations of Erlang ttdicts and arrays. In each table an
-array is used for integer keys >= 1 while an ttdict is used for all
-other keys. We use this information when building/processing
-tables.
+array is used for integer keys >= 1 while an ttdict is used for all other keys.
+
+We use this information when building/processing tables.
 
 ### Nil
 Nil is a type represented by the Erlang atom *nil*, whose main property is to be different from any other value. Lua uses nil as a kind of non-value, to represent the absence of a useful value.
