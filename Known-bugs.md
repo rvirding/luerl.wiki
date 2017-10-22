@@ -4,7 +4,7 @@ Some things which are known not to be implemented or work properly:
  
  - only limited standard libraries
  
- - proper handling of __ENV
+ - proper handling of _ENV
 
  - tail-call optimization in return
   
