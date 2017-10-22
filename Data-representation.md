@@ -70,12 +70,12 @@ In the external format tables are represented as lists of tuples, where the firs
 In the internal format tables are represented as references, to allocate a table reference the function `luerl_emul:alloc_table/2` is that returns a new reference and a state that includes this reference then given a name using `luerl:set_table1/3`. Single keys can be accessed using `luerl:get_table1/2` to resolve a name to a reference and then `luerl_emul:get_table_keys/3` to get the value for a given key in the table.
 
 ### Functions
-In the **external** representations functions are simply functions of the arity/2, where the first argument is a list of function arguments and the state at the time of function execution.
+In the external representations functions are simply functions of the arity/2, where the first argument is a list of function arguments and the state at the time of function execution.
 
 They return a tuple with a list of return values as the first argument and the new state. 
 
-All parameters are in the **external** format and all return values need to be in the **external** format.
+All parameters are in the external format and all return values need to be in the external format.
 
-In the **internal** format functions are a tuple with the first element being the atom `function` and the second a function of the arity/2.
+In the internal format functions are a tuple with the first element being the atom `function` and the second a function of the arity/2.
 
-Both the return values as well as the function parameters are in the **internal** format as well.
+Both the return values as well as the function parameters are in the internal format as well.
