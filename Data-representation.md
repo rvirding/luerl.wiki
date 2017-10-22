@@ -2,7 +2,7 @@ Luerl represents data in two ways, an internal and external formats. The externa
 
 The `luerl` module has two groups of functions, those ending in '1' and those that don't. Those that don't assume that the arguments are in external format and automatically encodes them, while those ending in '1' assume they are in internal format.
 
-In most cases using the external format is recommended as it makes code more readable and understandable. However saving the translation costs by directly manipulating data in the internal format can be worth it, once a function for the internal representation is used there is no going back! 
+In most cases using the external format makes code more readable and understandable. However saving the translation costs by directly manipulating data in the internal format can be worth it, once a function for the internal representation is used you are hooked and there is no going back! 
 
 To illustrate the following two code examples are identical the first using the external representation the second using the internal one:
 
