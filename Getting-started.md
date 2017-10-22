@@ -40,6 +40,8 @@ From that point you can create an src/ folder or start using http://erlang.mk/ t
 ### For the impatient
 Show me the ships!
 
+If you are looking for a good surprise, you need to first get sdl2 and sdl_image installed on your machine then you'll be are ready for the real thing.
+
 `$ cd ships`
 
 `$ ./demo.sh`
