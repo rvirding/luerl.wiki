@@ -46,8 +46,7 @@ See [luerl.hrl](https://github.com/rvirding/luerl/blob/develop/src/luerl.hrl) fo
 All tables are combinations of Erlang ttdicts and arrays. In each table an
 array is used for integer keys >= 1 while an ttdict is used for all
 other keys. We use this information when building/processing
-tables. Seems like Lua internaly stores elements as a (unordered)
-sequence of key-value elements, except maybe for the table part. 
+tables.
 
 ### Nil
 Nil is a type represented by the Erlang atom *nil*, whose main property is to be different from any other value. Lua uses nil as a kind of non-value, to represent the absence of a useful value.
