@@ -61,9 +61,13 @@ Strings are represented the same in both formats, luerl uses binary strings list
 Numbers are the same in both internal and external representations, they are represented as a simple number. Please be aware that in Lua <= 5.2 numbers are treated as floats.
 
 ### Tables
+Tables in Lua are known as associative arrays. All Lua types can be used as keys, except `nil`.
+
+Lua uses tables for all its data structures, lists, arrays, matrices, sets, bags, the kitchen sink, you name it! Tables implement all those data structures in a simple and effective way, next are some notes about its Luerl implementation.
+
 In the external format tables are represented as lists of tuples, where the first element is the index and the second the value or as lists of values where the index is implicitly assigned by their position in the list (starting with 1). The tables `[1]` and `[{1,1}]` are identical.
 
-In the internal format tables are represented as references, to allocate a table reference the function `luerl_emul:alloc_table/2` is that returns a new reference and a state that includes this reference then given a name using `luerl:set_table1/3`. As of writing this reading an entire table is not possible however single keys can be accessed using `luerl:get_table1/2` to resolve a name to a reference and then `luerl_emul:get_table_keys/3` to get the value for a given key in the table.
+In the internal format tables are represented as references, to allocate a table reference the function `luerl_emul:alloc_table/2` is that returns a new reference and a state that includes this reference then given a name using `luerl:set_table1/3`. Single keys can be accessed using `luerl:get_table1/2` to resolve a name to a reference and then `luerl_emul:get_table_keys/3` to get the value for a given key in the table.
 
 ### Functions
 In the **external** representations functions are simply functions of the arity/2, where the first argument is a list of function arguments and the second the state at the time of function execution. They return a tuple with a list of return values as the first argument and the new state as the second. 
