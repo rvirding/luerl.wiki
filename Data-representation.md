@@ -75,4 +75,4 @@ All parameters are in the **external** format and all return values need to be i
 
 In the **internal** format functions are a tuple with the first element being the atom `function` and the second a function of the arity/2.
 
-Both the return values as well as the function parameters are in the **internal** format.
+Both the return values as well as the function parameters are in the **internal** format as well.
