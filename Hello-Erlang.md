@@ -41,7 +41,9 @@ We can return a few value types from a function (as each element of the return l
 * an list (which will then be translated into a table with integer indexes)
 * a function (of the arrity 2)
 
-## Example: add function
+### Examples
+
+#### add function
 A very trivial example would be a add function:
 
 ```erlang
@@ -53,9 +55,9 @@ St1 = luerl:set_table([add], fun([A, B], St) -> {[A + B], St} end, St0).
 luerl:eval("return add(1, 1)", St1).
 ```
 
-A more complex example would be creating a process that counts things (yes that can also be done with variables but lets ignore that part). We implement a function called `counter` that will spawn a new erlang process that waits for messages. Then we return a table with 3 functions (`add`, `sub`, and `get`) that act as closures around the processes PID. We now have a lua table that can uses `send`, `receive` and `spawn` all functions that usually can't be accessed from luerl directly.
+A more complex example would be creating a process that counts things (yes that can also be done with variables but let's ignore that part). We implement a function called `counter` that will spawn a new erlang process that waits for messages. Then we return a table with 3 functions (`add`, `sub`, and `get`) that act as closures around the processes PID. We now have a lua table that can uses `send`, `receive` and `spawn` all functions that usually can't be accessed from `luerl` directly.
 
-## Example: counter process
+#### counter process
 
 ```erlang
 %% Our loop function for the process
