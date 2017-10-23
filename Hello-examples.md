@@ -3,7 +3,7 @@ To run the examples, do `make` and then start the Erlang command line with `erl 
 At the command line you are seeing the Lua State dumped, that is returned by these calls:
 
 #### execute a string
-    luerl:do("print(\"Hello, Robert(o)!\")").
+    luerl:do("print(\"Hello, Robert!\")").
 
 #### execute a file
     luerl:dofile("./examples/hello/hello.lua").
