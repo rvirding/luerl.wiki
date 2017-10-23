@@ -11,10 +11,10 @@ Note that Lua **Chunks** (see definition below) can travel between different Sta
 **State** means a Lua State, this *is* a Lua VM instance.        
 **Path** means a file system path and file name.  
 **KeyPath** means an Erlang list of **atoms** representing nested names, e.g. [table,pack] for table.pack.  
-**Keys** I don't know
+**Keys** means Lua table keys, they keys of a key-value structure.
 
 ### Hello Examples
-See below and files `hello.erl` and especially `hello2.erl` in `examples/hello/`.
+See below and files `hello.erl` and `hello2.erl` in [examples/hello/](https://github.com/rvirding/luerl/tree/develop/examples/hello).
 
 ### Functions
 **eval** and **do** functions differ only in what they return. The **do** functions return results and a new Lua State, the **eval** functions return a tuple starting on 'ok' or 'error', then the result, or cause of error.
