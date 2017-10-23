@@ -33,12 +33,10 @@ the method can be called like this:
 
     luerl:do(<<"print(inc(4))">>, State1)
 
-For more examples see `examples/hello/hello2.erl`.
-
 Examples
 --------
 
-For more exhaustive examples see `examples/hello/hello2.erl`:  
+For more examples see `[examples](https://github.com/rvirding/luerl/tree/develop/examples)` directory:  
 
 `./hello.erl` is a very brief example while `examples/hello/hello2.erl` is a
 comprehensive lists of most ways that come to mind of how to use the individual
