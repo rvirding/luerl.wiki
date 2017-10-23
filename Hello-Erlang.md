@@ -8,15 +8,15 @@ That is a good start for basic programs but in the case we use `luerl` to extend
 
 ## Functions
 
-Before we go into details how to do that a few words should be said about how functions are handled in Luerl. Here a Lua function maps to an Erlang function with two arguments:
+Before we go into details on how to do that a few words should be said about how functions are handled in Luerl. Here a Lua function maps to an Erlang function with two arguments:
 
-* the list of arguments passed to the lua function
-* the current state of the lua interpreter
+* the list of arguments passed to the Lua function
+* the current state of the Lua interpreter
 
-It then does it's magic and returns a tuple of two arguments:
+It then does it's work and return a tuple of two arguments:
 
 * a list of return values
-* the new state of the lua interpreter
+* the new state of the Lua interpreter
 
 So the call:
 
@@ -24,7 +24,7 @@ So the call:
 add(1, 2) # => 3
 ```
 
-would look like this for the erlang code interpreting it:
+would look like this for the Erlang code interpreting it:
 
 ```erlang
 add([1, 2], St) ->
