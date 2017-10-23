@@ -36,10 +36,10 @@ add([1, 2], St) ->
 We can return a few value types from a function (as each element of the return list):
 
 * a number (will always be treated as a float)
-* a (binary)string
-* a table, which is represented as a list of tuples where the 1st argument is a key and the second is the value.
-* an list (which will then be translated into a table with integer indexes)
-* a function (of the arrity 2)
+* a (binary) string
+* a table, which is represented as a list of tuples where the first argument is a key and the second is the value.
+* a list (which will then be translated into a table with integer indexes)
+* a function (of arity/2)
 
 ### Examples
 
