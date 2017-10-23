@@ -38,9 +38,7 @@ Examples
 
 For more information see the [examples](https://github.com/rvirding/luerl/tree/develop/examples) directory:  
 
-`./hello.erl` is very brief while `examples/hello/hello2.erl` is a
-comprehensive lists of most ways that come to mind on how to use the individual
- interface functions.
+`./hello.erl` is very brief while `examples/hello/hello2.erl` is a comprehensive list of ways on how to use the individual  interface functions.
 
 You can build and run these samples with:
 
