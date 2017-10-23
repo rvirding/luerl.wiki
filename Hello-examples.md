@@ -36,10 +36,10 @@ the method can be called like this:
 Examples
 --------
 
-For more examples see [examples](https://github.com/rvirding/luerl/tree/develop/examples) directory:  
+For more see the [examples](https://github.com/rvirding/luerl/tree/develop/examples) directory:  
 
-`./hello.erl` is a very brief example while `examples/hello/hello2.erl` is a
-comprehensive lists of most ways that come to mind of how to use the individual
+`./hello.erl` is a very brief while `examples/hello/hello2.erl` is a
+comprehensive lists of most ways that come to mind on how to use the individual
  interface functions.
 
 You can build and run these samples with:
