@@ -36,9 +36,9 @@ the method can be called like this:
 Examples
 --------
 
-For more see the [examples](https://github.com/rvirding/luerl/tree/develop/examples) directory:  
+For more information see the [examples](https://github.com/rvirding/luerl/tree/develop/examples) directory:  
 
-`./hello.erl` is a very brief while `examples/hello/hello2.erl` is a
+`./hello.erl` is very brief while `examples/hello/hello2.erl` is a
 comprehensive lists of most ways that come to mind on how to use the individual
  interface functions.
 
