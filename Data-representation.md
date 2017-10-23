@@ -25,7 +25,7 @@ S1 = luerl:set_table1([<<"t">>], {function, F}, S0).
 luerl:eval("return t()", S1). 
 ```
 
-## Datatypes
+## Data types
 
 For the Lua data types we internally use their corresponding Erlang type:
 
@@ -33,7 +33,7 @@ For the Lua data types we internally use their corresponding Erlang type:
 
 `true/false	- atoms true/false`
 
-`strings	- binaries`
+`strings	- string binaries`
 
 `numbers	- floats`
 
