@@ -4,7 +4,7 @@ This means that the only way to extend the reach of a Lua script is by filling t
 
 On the most basic level the standard libraries (`luerl_lib_...`) provide some of those functions. When `luerl:init()` is run to create a new lua-state those libraries get loaded and their functions added to the related tables, `luerl_lib_io` is loaded to `io` and so on.
 
-That is a good start for basic programs but in the case we use luerl to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
+That is a good start for basic programs but in the case we use `luerl` to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own Erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
 
 ## Functions
 
