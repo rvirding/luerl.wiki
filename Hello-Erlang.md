@@ -8,7 +8,7 @@ That is a good start for basic programs but in the case we use `luerl` to extend
 
 ## Functions
 
-Before we go into details on how to do that a few words should be said about how functions are handled in Luerl. Here a Lua function maps to an Erlang function with two arguments:
+A few words should be said about how functions are handled in Luerl. Here a Lua function maps to an Erlang function with two arguments:
 
 * the list of arguments passed to the Lua function
 * the current state of the Lua interpreter
