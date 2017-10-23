@@ -63,7 +63,7 @@ Numbers are the same in both internal and external representations, they are sim
 ### Tables
 Tables in Lua are known as associative arrays. All Lua types can be used as keys, except `nil`.
 
-Lua uses tables for all its data structures, lists, arrays, matrices, sets, bags, the kitchen sink, you name it, tables implement all those data structures in a simple and effective way, next are some notes about the Luerl implementation.
+Tables are the only data structure mechanism in Lua, tables implement many data types in simple and efficient ways, lists, sets, arrays, sparse matrices, structures, the kitchen sink, you name it. Tables in Lua are also used for several other purposes like global variables, modules, object and classes, next are some notes about the insides of its Luerl implementation.
 
 In the external format tables are represented as lists of tuples, where the first element is the index and the second the value or as lists of values where the index is implicitly assigned by their position in the list (starting with 1). The tables `[1]` and `[{1,1}]` are identical.
 
