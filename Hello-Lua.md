@@ -6,6 +6,8 @@ There is also a predefined way of passing data in and out of these functions. If
 
 One reason for having it this way is that it makes sandboxing very easy as Lua code cannot do this loading, it has to be done in the surrounding Erlang.
 
+## LUA_PATH
+?
 
 ## Sandboxing
 
