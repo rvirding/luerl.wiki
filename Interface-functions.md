@@ -11,7 +11,7 @@ Note that Lua **Chunks** (see definition below) can travel between different Sta
 **State** means a Lua State, this *is* a Lua VM instance.        
 **Path** means a file system path and file name.  
 **KeyPath** means an Erlang list of **atoms** representing nested names, e.g. [table,pack] for table.pack.  
-**Keys** means Lua table keys, they keys of a key-value structure.
+**Keys** means Lua table keys, the keys of a key-value structure.
 
 ### Hello Examples
 See below and files `hello.erl` and `hello2.erl` in [examples/hello/](https://github.com/rvirding/luerl/tree/develop/examples/hello).
