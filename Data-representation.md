@@ -58,7 +58,7 @@ Erlang atoms *true* and *false*.
 Strings are represented the same in both formats, luerl uses binary strings list strings will be interpreted as a table!
 
 ### Numbers
-Numbers are the same in both internal and external representations, they are represented as a simple number. Please be aware that in Lua <= 5.2 numbers are treated as floats.
+Numbers are the same in both internal and external representations, they are simple float numbers. Please be aware that in Lua <= 5.2 numbers are treated as floats.
 
 ### Tables
 Tables in Lua are known as associative arrays. All Lua types can be used as keys, except `nil`.
