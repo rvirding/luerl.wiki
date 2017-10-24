@@ -52,7 +52,7 @@ a throw/error/exit from the erlang code.
 ## Garbage collector
 Is important to note that the GC is never called by `luerl` itself. The main reason is that we could not work out a decent heuristic about when to call it. For example there is no heap as such we can check to see how much `luerl` memory we are using and when it fills. So it is left up to the caller to do so. Currently calling it from inside `luerl` is a not an option so you need to call it from the Erlang level.
 
-This might be useful if you want to reuse the initial state for each call as you can just throw away the returned state and not waste time doing a gc.
+This might be useful if you want to reuse the initial state for each call as you can just throw away the returned state and not waste time doing garbage collection.
 
 ## Compiler
 
