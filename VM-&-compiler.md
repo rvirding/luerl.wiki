@@ -50,7 +50,7 @@ includes the tag so we can uniquely catch it and not get confused with
 a throw/error/exit from the erlang code.
 
 ## Garbage collector
-Is important to note that the GC is never called by `luerl` itself. 
+Is important to note that the garbage collector is never called by `luerl` itself. 
 
 The main reason is that we could not work out a decent heuristic about when to call it. For example there is no heap as such we can check to see how much `luerl` memory we are using and when it fills. So it is left up to the caller to do so. Currently calling it from inside `luerl` is a not an option so you need to call it from the Erlang level.
 
