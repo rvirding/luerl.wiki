@@ -1,4 +1,4 @@
-> [Lua](https://lua.org) is implemented as a library to start include luerl on your OTP application.
+> [Lua](https://lua.org) is implemented as a library to start first include luerl on your OTP application.
 
 For this tutorial we're going to use [erlang.mk](https://erlang.mk) to setup quickly our environment, build our code and start or stop the project release.
 
