@@ -118,8 +118,6 @@ WIKIDOC TOCXSL -->
 <!-- WIKIDOC PDFONLY
 <h1>Preface</h1>
 WIKIDOC PDFONLY -->
-[Luerl](https://luerl.org) is an implementation of standard Lua 5.2 written in Erlang/OTP.
-
 Lua is a powerful, efficient, lightweight, embeddable scripting language common in games, IoT devices, AI bots, machine learning and scientific computing research.
 
 It supports procedural, object-oriented, functional, data-driven, reactive, organizational programming and data description.
