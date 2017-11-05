@@ -43,7 +43,7 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<div class='covertitle'><b>Luerl</b> documentation<br><span class='generated'>generated from github luerl.wiki: ###_WIKIDOC_GENDATE_###</span><span class='generated'>generated from github luerl.wiki: ###_WIKIDOC_GENDATE_###</span></div>
+<div class='covertitle'><b>Luerl</b> documentation<br><span class='generated'>Luerl is an implementation of standard Lua 5.2 written in Erlang/OTP. generated from github luerl.wiki: ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
