@@ -1,5 +1,5 @@
 <!-- WIKIDOC CONFIG
---filename documentation.pdf
+--filename luerl.pdf
 --page-size A4
 --margin-top 2cm
 --margin-left 2cm
