@@ -119,7 +119,7 @@ WIKIDOC TOCXSL -->
 <h1>Preface</h1>
 WIKIDOC PDFONLY -->
 
-"It's called Luerl, and is a complete implementation of Lua 5.2." &mdash; Robert Virding
+"It's called Luerl, and is a complete implementation of Lua 5.3." &mdash; Robert Virding
 
 Lua is a powerful, efficient, lightweight, embeddable scripting language common in games, IoT devices, machine learning and scientific computing research.
 
