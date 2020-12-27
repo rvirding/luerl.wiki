@@ -1,26 +1,29 @@
 <!-- WIKIDOC CONFIG
---filename luerl.pdf
+--filename Luerl-documentation.pdf
 --page-size A4
 --margin-top 2cm
 --margin-left 2cm
 --margin-bottom 2cm
 --margin-right 2cm
 --footer-font-name Verdana
---footer-font-size 6
+--footer-font-size 9
 --footer-spacing 10
 --footer-right [page]
 WIKIDOC CONFIG -->
 
 <!-- WIKIDOC HTMLHEAD
 <html>
- <head>
-  <STYLE type='text/css'>
+<head>
+<STYLE type='text/css'>
 	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
 
-	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
+	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%;}	
+	table { border: 1px solid #ccc; }
+
 	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
+	tr.topborder td { border-top: 1px solid #ccc; }
 	table tr:first-child { background-color: #ddd; }
 	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
 
@@ -28,22 +31,39 @@ WIKIDOC CONFIG -->
 	h2 { margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 3ex; 13.3px}
 
+	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
+	table.datafifo td:first-child { text-align: left; }
+	table.datafifo tr:first-child td { font-weight: bold; }
+
+	table.combinedtime td { text-align: center;  width: auto !important; }
+
+	.green {background-color: #73e600;}
+	.yellow {background-color: yellow;}
 	.breakbefore { page-break-before: always; }
+	.breakafter { page-break-after: always; }
 	.wiki_only { display: none; }
-  </STYLE>
- </head>
- <body>
+
+	img { padding: 5px; }
+	img.bram_recorder { width:30%; padding: 10px; }
+	img.simple_tdc { width:82%; }
+	img.doublepage_TDC { width:82%; }
+	img.TDL { width:70%; }
+	img.jTDC { width:82%; }
+	img.serializer { width:80%; padding: 20px 0 20px 0; }
+	img.readout_inl { width:62%; padding: 0; }
+	img.readout_dnl { width:62%; padding: 0; }
+	img.lab { padding:0; }
+</STYLE>
+</head>
+<body>
 WIKIDOC HTMLHEAD -->
 
 <!-- WIKIDOC HTMLFOOT
- </body>
-</html>
+</body></html>
 WIKIDOC HTMLFOOT -->
 
-<!-- the following WIKIDOC comments are optional -->
-
 <!-- WIKIDOC COVER
-<div class='covertitle'><b>Luerl</b>: documentation<br><span class='generated'>The implementation of Lua in Erlang written for the BEAM ecosystem.</span></div>
+<div class='covertitle'><b>Luerl</b> documentation<br><span class='generated'>generated from Luerl github wiki: ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
@@ -113,22 +133,31 @@ WIKIDOC COVER -->
 </xsl:stylesheet>
 WIKIDOC TOCXSL -->
 
-<!-- end of wikidoc config section -->
+<!-- end of config section -->
 
 <!-- WIKIDOC PDFONLY
-<h1>Preface</h1>
+<h1>Luerl - Lua in Erlang</h1>
 WIKIDOC PDFONLY -->
+<img src="https://luerl.org/images/luerl.png" align="right" width="200" alt="Luerl">
+> Luerl is an implementation of standard Lua 5.3 written in Erlang/OTP.
 
-"It's called Luerl, and is a complete implementation of Lua 5.3." &mdash; Robert Virding
+**The migration from Lua 5.2 to 5.3 is very much Work-In-Progress. Please test it but there are as yet no guratantees.**
 
-Lua is a powerful, efficient, lightweight, embeddable scripting language common in games, IoT devices, machine learning and scientific computing research.
+Lua is a lightweight, multi-paradigm, scripting programming language, intended to be a extension designed for embedded use in applications.
 
-It supports procedural, object-oriented, functional, data-driven, reactive, organizational programming and data description.
+It supports procedural, object-oriented, functional, data-driven, reactive, organizational programming and more.
 
-Being an extension language, Lua has no notion of a "main" program: it works as a library embedded in a host. The host program can invoke functions to execute a piece of Lua code, can write and read Lua variables, and call Erlang functions by Lua code.
+Luerl works as a library embedded in a host simple called the embedding program. The host program can invoke functions to execute a piece of Lua code, can write and read Lua variables, and call Erlang functions by Lua code.
 
-The Luerl VM is a mixture of interpreting Lua VM instructions and using Erlang directly to implement function calls.
+Through the use of Erlang, Luerl can be augmented to cope with a wide range of different domains, creating a customized language sharing a syntactical framework.
 
-Through the use of Erlang functions, Luerl can be augmented to cope with a wide range of different domains, creating a customized language sharing a syntactical framework. 
+## Online documentation
 
-Luerl is a library, written in clean Erlang/OTP. For more information, click on the [get started](https://github.com/rvirding/luerl/wiki/0.2-Getting-started) tutorial. You may also browse the [examples](https://github.com/rvirding/luerl/tree/develop/examples) and learn from the source code.
+Luerl is implemented as a library written in Erlang. See the [github wiki page](https://github.com/rvirding/luerl/wiki) for examples & documentation.
+
+
+## Community and ecosystems
+
+[Luerl on Slack](https://luerl.slack.com), join by requesting an invite [here](http://luerl-slack.herokuapp.com/)
+
+Luerl embraces both [Erlang](https://erlang.org) and [Lua](https://lua.org) communities and ecosystems.
