@@ -139,7 +139,7 @@ WIKIDOC TOCXSL -->
 <h1>Luerl - Lua in Erlang</h1>
 WIKIDOC PDFONLY -->
 <img src="https://luerl.org/images/luerl.png" align="right" width="200" alt="Luerl">
-> Luerl is an implementation of standard Lua 5.3 written in Erlang/OTP.
+__Luerl__ an implementation of standard Lua 5.3 written in Erlang/OTP.
 
 **The migration from Lua 5.2 to 5.3 is very much Work-In-Progress. Please test it but there are as yet no guratantees.**
 
