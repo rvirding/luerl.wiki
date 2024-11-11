@@ -140,8 +140,6 @@ WIKIDOC TOCXSL -->
 WIKIDOC PDFONLY -->
 <img src="https://luerl.org/images/luerl.png" align="right" width="200" alt="Luerl">Luerl is an implementation of Lua 5.3 written in Erlang/OTP.
 
-**The migration from Lua 5.2 to 5.3 is very much Work-In-Progress. Please test it but there are as yet no guratantees.**
-
 Lua is a lightweight, multi-paradigm, scripting programming language, intended to be a extension designed for embedded use in applications.
 
 It supports procedural, object-oriented, functional, data-driven, reactive, organizational programming and more.
